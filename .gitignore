@@ -1,0 +1,4 @@
+data/campus_events_large.csv
+output/
+*.log
+.venv/
